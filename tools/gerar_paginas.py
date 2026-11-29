@@ -25,6 +25,8 @@ PAGINAS = [
     ('alfredo',  '5548984037090', '(48) 98403-7090', 'Alfredo'),
     ('lua',      '5548988196199', '(48) 98819-6199', 'Lua'),
     ('vania',    '5548992469938', '(48) 99246-9938', 'Vânia'),
+    ('fabiobito', '5548996496996', '(48) 99649-6996', 'Fábio Bito'),
+    ('adriane',  '5548999177755', '(48) 99917-7755', 'Adriane'),
 ]
 src = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
 for slug, num, fone, nome in PAGINAS:
