@@ -179,8 +179,11 @@ dialog .x{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radi
 .tlpics.one{grid-template-columns:1fr}.tlpics.one .photo{height:auto;aspect-ratio:16/9}
 @media(max-width:700px){.tlrow{grid-template-columns:1fr}.tlpics .photo{height:210px}.tlpics.one .photo{height:auto}}
 .tlvideo{display:grid;gap:12px;justify-items:start}
-.tlvideo iframe{width:100%;max-width:400px;height:720px;border:0;border-radius:18px;background:#fff;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
-@media(max-width:700px){.tlvideo{justify-items:center}.tlvideo iframe{max-width:100%;height:min(720px,175vw)}}
+.vbox{position:relative;width:100%;max-width:400px;height:560px;overflow:hidden;border-radius:18px;background:#000;box-shadow:0 30px 60px -30px rgba(0,0,0,.45)}
+.vbox iframe{position:absolute;left:0;top:-58px;width:100%;height:760px;border:0}
+.vshield{position:absolute;left:0;right:0;z-index:2;background:transparent}
+.vshield.top{top:0;height:56px}.vshield.bot{bottom:0;height:70px}
+@media(max-width:700px){.tlvideo{justify-items:center}.vbox{max-width:100%;height:min(560px,140vw)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <script>
@@ -307,8 +310,11 @@ document.addEventListener('click', e => { const a = e.target.closest('a[href*="w
       <div class="tlrow">
         <div class="tldate"><small>Agosto de 2026</small><b>Obra em andamento</b><span class="badge">Em vídeo</span><p class="muted">Veja a casa sendo construída: vídeo gravado na obra em agosto.</p></div>
         <div class="tlvideo">
-          <iframe src="https://www.instagram.com/reel/DdJV-CWDU2b/embed/" title="Vídeo da obra em agosto de 2026 no Instagram" loading="lazy" allowtransparency="true" allow="encrypted-media; autoplay; clipboard-write; picture-in-picture" scrolling="no"></iframe>
-          <a class="btn btn-ghost" href="https://www.instagram.com/reel/DdJV-CWDU2b/" target="_blank" rel="noopener" style="color:var(--ink);border-color:var(--line);background:#fff">Abrir no Instagram</a>
+          <div class="vbox">
+            <iframe src="https://www.instagram.com/reel/DdJV-CWDU2b/embed/" title="Vídeo da obra em agosto de 2026" loading="lazy" allowtransparency="true" allow="encrypted-media; autoplay; picture-in-picture" scrolling="no"></iframe>
+            <span class="vshield top" aria-hidden="true"></span><span class="vshield bot" aria-hidden="true"></span>
+          </div>
+          <a class="btn btn-wood" href="https://wa.me/5548996615473?text=Ol%C3%A1%21%20Vim%20do%20site%20e%20gostei%20dessa%20casa%20em%20Ant%C3%B4nio%20Carlos%20%E2%80%93%20SC.%20Tenho%20interesse%21">Gostou? Chame no WhatsApp</a>
         </div>
       </div>
       <div class="tlrow">
