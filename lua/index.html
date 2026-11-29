@@ -216,7 +216,9 @@ window.PIXEL_ID = '723024560727619';
 /* página de origem: /rickson -> rickson ; raiz -> principal */
 window.PAGINA = (location.pathname.replace(/\/index\.html$/, '').split('/').filter(Boolean).pop() || 'principal').replace(/[^a-z0-9]/gi, '_').toLowerCase();
 /* evita disparar de novo no mesmo celular por 30 minutos */
+window.TESTE_META = (() => { try { const c = new URLSearchParams(location.search).get('test_event_code'); if (c) sessionStorage.setItem('tec', c); return sessionStorage.getItem('tec') || ''; } catch (_) { return ''; } })();
 window.umaVez = (chave, minutos) => {
+  if (window.TESTE_META) return true;
   try {
     const k = 'px_' + chave, agora = Date.now(), ult = +localStorage.getItem(k) || 0;
     if (agora - ult < minutos * 60000) return false;
@@ -230,7 +232,7 @@ window.evento = (nome, dados, atraso) => {
   const servidor = () => {
     const ck = n => (document.cookie.match('(?:^|; )' + n + '=([^;]*)') || [])[1];
     const fbclid = new URLSearchParams(location.search).get('fbclid');
-    const body = JSON.stringify({event_name: nome, event_id: id, url: location.href, fbp: ck('_fbp'), fbc: ck('_fbc') || (fbclid ? 'fb.1.' + Date.now() + '.' + fbclid : undefined), dados});
+    const body = JSON.stringify({event_name: nome, event_id: id, test_event_code: window.TESTE_META || undefined, url: location.href, fbp: ck('_fbp'), fbc: ck('_fbc') || (fbclid ? 'fb.1.' + Date.now() + '.' + fbclid : undefined), dados});
     try { if (navigator.sendBeacon(new URL('/api/evento', location.origin), new Blob([body], {type: 'application/json'}))) return; } catch (_) {}
     fetch('/api/evento', {method: 'POST', body, keepalive: true, headers: {'content-type': 'application/json'}}).catch(() => {});
   };

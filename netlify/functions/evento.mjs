@@ -29,7 +29,7 @@ export default async (req, context) => {
     user_data, custom_data,
   };
   const r = await fetch(`https://graph.facebook.com/v24.0/${PIXEL}/events?access_token=${encodeURIComponent(token)}`, {
-    method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ data: [evento] }),
+    method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ data: [evento], ...(/^TEST\w{1,20}$/.test(b.test_event_code || '') ? { test_event_code: b.test_event_code } : {}) }),
   });
   if (!r.ok) console.log('Meta CAPI erro', r.status, (await r.text()).slice(0, 300));
   return new Response(r.ok ? 'ok' : 'erro', { status: r.ok ? 200 : 502 });
