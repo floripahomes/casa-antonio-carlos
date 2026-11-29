@@ -34,7 +34,8 @@ p{margin:0}
 /* nav */
 nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px max(5vw,16px);background:rgba(15,21,19,.78);backdrop-filter:blur(12px);color:#fff}
 .logo{font:700 17px Urbanist,sans-serif;display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none}
-.logo i{width:12px;height:12px;border:2px solid var(--wood2);transform:rotate(45deg);display:block}
+.logo img{height:46px;width:auto;display:block;filter:drop-shadow(0 2px 6px rgba(0,0,0,.5))}
+.logo span{padding-left:12px;border-left:1px solid rgba(255,255,255,.25);line-height:1.15}
 .navlinks{display:flex;gap:22px}.navlinks a{color:#d9d4cc;text-decoration:none;font-size:15px}.navlinks a:hover{color:#fff}
 nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 @media(max-width:860px){.navlinks{display:none}}@media(max-width:600px){.logo em{display:none}}
@@ -69,7 +70,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .pin em{width:16px;height:16px;border-radius:50%;background:var(--pool);box-shadow:0 0 0 0 rgba(55,182,192,.7);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 18px rgba(55,182,192,0)}100%{box-shadow:0 0 0 0 rgba(55,182,192,0)}}
 .cap{font-size:13px;color:var(--muted);margin-top:10px}
-@media(max-width:600px){.hero img{object-position:30% 50%}.hero::after{background:linear-gradient(180deg,rgba(8,12,20,.2) 0%,rgba(8,12,20,.55) 32%,rgba(10,14,12,.9) 60%,rgba(10,14,12,.97) 100%)}.price{width:100%}}
+@media(max-width:600px){.hero{display:block;min-height:0;padding-top:66px;background:#0a0e0d}.hero img{position:relative;inset:auto;height:auto;aspect-ratio:1537/1023;object-position:50% 50%;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}.hero::after{display:none}.hero .in{padding:6px 16px 32px}.price{width:100%}.logo span{font-size:15px}}
 @media(max-width:860px){.lot{grid-template-columns:1fr}}
 /* 3d */
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 40px;margin-bottom:28px}
@@ -190,7 +191,7 @@ document.addEventListener('click', e => { const a = e.target.closest('a[href*="w
 </head>
 <body>
 <nav>
-  <a class="logo" href="#topo"><i></i>Casa Centro<em style="font-style:normal">&nbsp;· Antônio Carlos</em></a>
+  <a class="logo" href="#topo" aria-label="A2N · Casa Centro, Antônio Carlos"><img src="img/logo-a2n.png" alt="A2N" width="36" height="46"><span>Casa Centro<em style="font-style:normal">&nbsp;· Antônio Carlos</em></span></a>
   <div class="navlinks"><a href="#lote">O lote</a><a href="#obra3d">Obra em 3D</a><a href="#evolucao">Evolução</a><a href="#externa">Lazer</a><a href="#planta">Planta</a><a href="#ficha">Valores</a></div>
   <a class="btn btn-wood" href="https://wa.me/5548996615473?text=Ol%C3%A1%21%20Vim%20do%20site%20e%20gostei%20dessa%20casa%20em%20Ant%C3%B4nio%20Carlos%20%E2%80%93%20SC.%20Tenho%20interesse%21">Tenho interesse</a>
 </nav>
