@@ -15,6 +15,10 @@ assert n >= 4, n
 assert FONE_ORIG in s
 s = s.replace(FONE_ORIG, FONE_NOVO)
 assert NUM_ORIG not in s
+# preview de compartilhamento aponta para a página do corretor
+s = s.replace('<meta property="og:url" content="https://a2nconstrutora.netlify.app/">', f'<meta property="og:url" content="{URL}">')
+s = s.replace('<link rel="canonical" href="https://a2nconstrutora.netlify.app/">', f'<link rel="canonical" href="{URL}">')
+assert URL in s
 # caminhos das imagens passam a ser absolutos (a página fica numa subpasta)
 s = re.sub(r'(["\'`(])img/', r'\1/img/', s)
 os.makedirs(os.path.join(ROOT, SLUG), exist_ok=True)
