@@ -42,7 +42,13 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 @media(max-width:860px){.navlinks{display:none}}@media(max-width:600px){.logo em{display:none}}
 /* hero */
 .hero{position:relative;min-height:min(100svh,920px);display:flex;align-items:flex-end;color:#fff;background:#0b1220}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% 60%}
+.hero .slides{position:absolute;inset:0;overflow:hidden}
+.hero .sl{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.06);transition:opacity 1.4s ease,transform 7s ease-out}
+.hero .sl.on{opacity:1;transform:scale(1)}
+.hero .sl.b1{object-position:50% 62%}.hero .sl.b2{object-position:50% 64%}
+.dots{position:absolute;right:max(5vw,16px);top:84px;z-index:2;display:flex;gap:8px}
+.dots button{width:28px;height:4px;border:0;border-radius:2px;background:rgba(255,255,255,.35);cursor:pointer;padding:0}
+.dots button[aria-current=true]{background:var(--wood2)}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,12,20,.35) 0%,rgba(8,12,20,0) 30%,rgba(8,12,20,.55) 62%,rgba(10,14,12,.95) 100%)}
 .hero .in{position:relative;z-index:1;width:100%;padding:120px max(5vw,16px) clamp(32px,5vw,64px)}
 .hero h1{font-size:clamp(38px,6.4vw,76px);font-weight:800;max-width:14ch}
@@ -71,7 +77,7 @@ nav .btn{min-height:42px;padding:0 18px;font-size:15px}
 .pin em{width:16px;height:16px;border-radius:50%;background:var(--pool);box-shadow:0 0 0 0 rgba(55,182,192,.7);animation:pulse 2s infinite}
 @keyframes pulse{70%{box-shadow:0 0 0 18px rgba(55,182,192,0)}100%{box-shadow:0 0 0 0 rgba(55,182,192,0)}}
 .cap{font-size:13px;color:var(--muted);margin-top:10px}
-@media(max-width:600px){.hero{display:block;min-height:0;padding-top:66px;background:#0a0e0d}.hero img{position:relative;inset:auto;height:auto;aspect-ratio:1537/1023;object-position:50% 50%;-webkit-mask-image:linear-gradient(#000 78%,transparent);mask-image:linear-gradient(#000 78%,transparent)}.hero::after{display:none}.hero .in{padding:6px 16px 32px}.price{width:100%}.logo span{font-size:15px;padding-left:9px}.logo small{font-size:10.5px}.logo img{height:38px}.logo{gap:9px}nav{gap:8px;padding-inline:12px}nav .btn{padding:0 13px;font-size:13.5px;white-space:nowrap;min-height:40px}}
+@media(max-width:600px){.hero{display:block;min-height:0;padding-top:66px;background:#0a0e0d}.hero .slides{position:relative;inset:auto;aspect-ratio:3/2;-webkit-mask-image:linear-gradient(#000 80%,transparent);mask-image:linear-gradient(#000 80%,transparent)}.hero .sl.b1{object-position:50% 55%}.hero .sl.b2{object-position:50% 61%}.dots{top:auto;bottom:auto;right:16px;margin-top:-26px;position:relative;justify-content:flex-end}.hero::after{display:none}.hero .in{padding:6px 16px 32px}.price{width:100%}.logo span{font-size:15px;padding-left:9px}.logo small{font-size:10.5px}.logo img{height:38px}.logo{gap:9px}nav{gap:8px;padding-inline:12px}nav .btn{padding:0 13px;font-size:13.5px;white-space:nowrap;min-height:40px}}
 @media(max-width:860px){.lot{grid-template-columns:1fr}}
 /* 3d */
 .head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:16px 40px;margin-bottom:28px}
@@ -204,7 +210,11 @@ document.addEventListener('click', e => { const a = e.target.closest('a[href*="w
 </nav>
 
 <header class="hero" id="topo">
-  <img src="img/fachada.jpg" alt="Fachada da casa à noite com iluminação em LED, ripado amadeirado e garagem para dois carros">
+  <div class="slides">
+    <img class="sl b1 on" src="img/banner1.jpg" alt="Fachada da casa ao entardecer com portão de vidro, iluminação e garagem para dois carros">
+    <img class="sl b2" src="img/banner2.jpg" alt="Vista aérea da casa com piscina iluminada, muros e paisagismo no Centro de Antônio Carlos" loading="lazy">
+  </div>
+  <div class="dots" role="group" aria-label="Fotos da capa"><button aria-label="Foto 1" aria-current="true"></button><button aria-label="Foto 2" aria-current="false"></button></div>
   <div class="in wrap">
     <p class="loc">Centro · Antônio Carlos – SC</p>
     <h1>Uma casa de alto padrão num lote de 360 m²</h1>
@@ -462,6 +472,11 @@ gal.tabIndex = 0; gal.addEventListener('keydown', e => { if (e.key==='ArrowRight
 const ba = $('#ba'), bi = ba.querySelector('input');
 bi.addEventListener('input', () => ba.style.setProperty('--x', bi.value+'%'));
 
+/* capa em slides */
+{ const sl = document.querySelectorAll('.hero .sl'), db = document.querySelectorAll('.dots button'); let cur = 0, tm;
+  const go = i => { cur = i; sl.forEach((im,k) => im.classList.toggle('on', k===i)); db.forEach((b,k) => b.setAttribute('aria-current', k===i)); };
+  const auto = () => { clearInterval(tm); tm = setInterval(() => go((cur+1) % sl.length), 5000); };
+  db.forEach((b,k) => b.onclick = () => { go(k); auto(); }); auto(); }
 /* ======= MAQUETE 3D ======= */
 const STEPS = [
   ['Terreno','360 m² planos no Centro, com rua calçada e rede elétrica na frente.'],
