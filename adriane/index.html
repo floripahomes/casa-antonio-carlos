@@ -211,7 +211,7 @@ dialog .x{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radi
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 <script>
-/* Pixel da Meta: coloque o ID entre as aspas */
+/* Pixel da Meta + API de Conversões (mesmo event_id nos dois, a Meta conta uma vez só) */
 window.PIXEL_ID = '723024560727619';
 /* página de origem: /rickson -> rickson ; raiz -> principal */
 window.PAGINA = (location.pathname.replace(/\/index\.html$/, '').split('/').filter(Boolean).pop() || 'principal').replace(/[^a-z0-9]/gi, '_').toLowerCase();
@@ -223,23 +223,37 @@ window.umaVez = (chave, minutos) => {
     localStorage.setItem(k, agora); return true;
   } catch (_) { return true; }
 };
+/* envia o evento pelo navegador (Pixel) e pelo servidor (API de Conversões) */
+window.evento = (nome, dados, atraso) => {
+  const id = nome + '.' + Date.now() + '.' + Math.random().toString(36).slice(2, 8);
+  if (window.fbq) fbq(['PageView', 'Lead', 'Contact'].includes(nome) ? 'track' : 'trackCustom', nome, dados, {eventID: id});
+  const servidor = () => {
+    const ck = n => (document.cookie.match('(?:^|; )' + n + '=([^;]*)') || [])[1];
+    const fbclid = new URLSearchParams(location.search).get('fbclid');
+    const body = JSON.stringify({event_name: nome, event_id: id, url: location.href, fbp: ck('_fbp'), fbc: ck('_fbc') || (fbclid ? 'fb.1.' + Date.now() + '.' + fbclid : undefined), dados});
+    try { if (navigator.sendBeacon(new URL('/api/evento', location.origin), new Blob([body], {type: 'application/json'}))) return; } catch (_) {}
+    fetch('/api/evento', {method: 'POST', body, keepalive: true, headers: {'content-type': 'application/json'}}).catch(() => {});
+  };
+  atraso ? setTimeout(servidor, atraso) : servidor();
+};
 if (window.PIXEL_ID) {
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
   fbq('init', window.PIXEL_ID);
-  fbq('track', 'PageView', {pagina: PAGINA});
+  /* espera 1,5 s para o cookie _fbp existir antes de mandar pelo servidor */
+  evento('PageView', {pagina: PAGINA}, 1500);
   /* visita por página (uma por pessoa a cada 30 min): aparece como Visita_rickson, Visita_amanda... */
-  if (umaVez('visita_' + PAGINA, 30)) fbq('trackCustom', 'Visita_' + PAGINA, {pagina: PAGINA});
+  if (umaVez('visita_' + PAGINA, 30)) evento('Visita_' + PAGINA, {pagina: PAGINA}, 1500);
 }
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href*="wa.me"]');
-  if (!a || !window.fbq) return;
+  if (!a) return;
   /* Lead uma vez só por celular a cada 30 min, mesmo clicando várias vezes */
   if (umaVez('lead_' + PAGINA, 30)) {
-    fbq('track', 'Lead', {content_name: 'Casa Centro Antônio Carlos', content_category: PAGINA, value: 1250000, currency: 'BRL'});
-    fbq('track', 'Contact', {content_category: PAGINA});
-    fbq('trackCustom', 'Lead_' + PAGINA, {pagina: PAGINA});
+    evento('Lead', {content_name: 'Casa Centro Antônio Carlos', content_category: PAGINA, value: 1250000, currency: 'BRL'});
+    evento('Contact', {content_category: PAGINA});
+    evento('Lead_' + PAGINA, {pagina: PAGINA});
   }
-  /* dá tempo do Pixel enviar o evento antes de abrir o WhatsApp */
+  /* dá tempo de enviar o evento antes de abrir o WhatsApp */
   e.preventDefault(); const href = a.href; setTimeout(() => { location.href = href; }, 350);
 });
 </script>
