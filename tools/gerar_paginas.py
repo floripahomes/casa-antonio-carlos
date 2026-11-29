@@ -1,0 +1,32 @@
+"""Gera as páginas dos corretores a partir do index.html principal.
+Rode depois de qualquer mudança no index.html:  python3 tools/gerar_paginas.py"""
+import re, os, urllib.parse
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+BASE = 'https://a2nconstrutora.netlify.app'
+NUM_ORIG, FONE_ORIG = '5548996615473', '(48) 99661-5473'
+# slug, número com DDI, número exibido, nome
+PAGINAS = [
+    ('imobiliaria-antonio-carlos', '5548999474958', '(48) 99947-4958', 'Michel'),
+    ('keli',    '5548991674013', '(48) 99167-4013', 'Keli'),
+    ('thayse',  '5548988313982', '(48) 98831-3982', 'Thayse'),
+    ('carlos',  '5548998336899', '(48) 99833-6899', 'Carlos'),
+    ('daniel',  '5548999876199', '(48) 99987-6199', 'Daniel'),
+    ('kleber',  '5548984189159', '(48) 98418-9159', 'Kleber'),
+    ('kretzer', '5548999308447', '(48) 99930-8447', 'Kretzer'),
+]
+src = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
+for slug, num, fone, nome in PAGINAS:
+    url = f'{BASE}/{slug}'
+    msg = f'Olá! Vi a casa no site e gostaria de mais informações sobre ela: {url}'
+    s, n = re.subn(r'https://wa\.me/' + NUM_ORIG + r'\?text=[^"]*', 'https://wa.me/' + num + '?text=' + urllib.parse.quote(msg), src)
+    assert n >= 4, (slug, n)
+    assert FONE_ORIG in s
+    s = s.replace(FONE_ORIG, fone)
+    assert NUM_ORIG not in s
+    s = s.replace(f'<meta property="og:url" content="{BASE}/">', f'<meta property="og:url" content="{url}">')
+    s = s.replace(f'<link rel="canonical" href="{BASE}/">', f'<link rel="canonical" href="{url}">')
+    assert url in s
+    s = re.sub(r'(["\'`(])img/', r'\1/img/', s)
+    os.makedirs(os.path.join(ROOT, slug), exist_ok=True)
+    open(os.path.join(ROOT, slug, 'index.html'), 'w', encoding='utf-8').write(s)
+    print(f'{BASE}/{slug}  ->  {nome} {fone}  ({n} botões)')
