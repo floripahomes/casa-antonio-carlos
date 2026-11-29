@@ -213,17 +213,33 @@ dialog .x{position:absolute;top:8px;right:8px;width:44px;height:44px;border-radi
 <script>
 /* Pixel da Meta: coloque o ID entre as aspas */
 window.PIXEL_ID = '723024560727619';
+/* página de origem: /rickson -> rickson ; raiz -> principal */
+window.PAGINA = (location.pathname.replace(/\/index\.html$/, '').split('/').filter(Boolean).pop() || 'principal').replace(/[^a-z0-9]/gi, '_').toLowerCase();
+/* evita disparar de novo no mesmo celular por 30 minutos */
+window.umaVez = (chave, minutos) => {
+  try {
+    const k = 'px_' + chave, agora = Date.now(), ult = +localStorage.getItem(k) || 0;
+    if (agora - ult < minutos * 60000) return false;
+    localStorage.setItem(k, agora); return true;
+  } catch (_) { return true; }
+};
 if (window.PIXEL_ID) {
   !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
-  fbq('init', window.PIXEL_ID); fbq('track', 'PageView');
+  fbq('init', window.PIXEL_ID);
+  fbq('track', 'PageView', {pagina: PAGINA});
+  /* visita por página (uma por pessoa a cada 30 min): aparece como Visita_rickson, Visita_amanda... */
+  if (umaVez('visita_' + PAGINA, 30)) fbq('trackCustom', 'Visita_' + PAGINA, {pagina: PAGINA});
 }
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href*="wa.me"]');
   if (!a || !window.fbq) return;
-  const pagina = location.pathname.replace(/\//g, '') || 'principal';
-  fbq('track', 'Lead', {content_name: 'Casa Centro Antônio Carlos', content_category: pagina, value: 1250000, currency: 'BRL'});
-  fbq('track', 'Contact', {content_category: pagina});
-  // dá tempo do Pixel enviar o evento antes de abrir o WhatsApp
+  /* Lead uma vez só por celular a cada 30 min, mesmo clicando várias vezes */
+  if (umaVez('lead_' + PAGINA, 30)) {
+    fbq('track', 'Lead', {content_name: 'Casa Centro Antônio Carlos', content_category: PAGINA, value: 1250000, currency: 'BRL'});
+    fbq('track', 'Contact', {content_category: PAGINA});
+    fbq('trackCustom', 'Lead_' + PAGINA, {pagina: PAGINA});
+  }
+  /* dá tempo do Pixel enviar o evento antes de abrir o WhatsApp */
   e.preventDefault(); const href = a.href; setTimeout(() => { location.href = href; }, 350);
 });
 </script>
