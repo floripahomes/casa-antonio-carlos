@@ -4,6 +4,8 @@ import re, os, urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://a2nconstrutora.netlify.app'
 NUM_ORIG, FONE_ORIG = '5548996615473', '(48) 99661-5473'
+# preço diferente por página (padrão R$ 1.250.000)
+PRECO = {'jean': ('1.450.000', '1450000', 'og-casa-1450.jpg')}
 # slug, número com DDI, número exibido, nome
 PAGINAS = [
     ('imobiliaria-antonio-carlos', '5548999474958', '(48) 99947-4958', 'Michel'),
@@ -13,7 +15,7 @@ PAGINAS = [
     ('daniel',  '5548999876199', '(48) 99987-6199', 'Daniel'),
     ('kleber',  '5548984189159', '(48) 98418-9159', 'Kleber'),
     ('kretzer', '5548999308447', '(48) 99930-8447', 'Kretzer'),
-    ('jean',    '5547933843733', '(47) 93384-3733', 'Jean'),
+    ('jean',    '5547933843733', '(47) 93384-3733', 'Jan'),
     ('pedro',    '5548984737606', '(48) 98473-7606', 'Pedro'),
     ('carbonel', '5548996165218', '(48) 99616-5218', 'Tiago Carbonel'),
     ('rickson',  '5548998441759', '(48) 99844-1759', 'Rickson'),
@@ -40,6 +42,10 @@ for slug, num, fone, nome in PAGINAS:
     s = s.replace(f'<meta property="og:url" content="{BASE}/">', f'<meta property="og:url" content="{url}">')
     s = s.replace(f'<link rel="canonical" href="{BASE}/">', f'<link rel="canonical" href="{url}">')
     assert url in s
+    if slug in PRECO:
+        txt, num_val, og = PRECO[slug]
+        assert s.count('1.250.000') >= 5 and 'value: 1250000' in s
+        s = s.replace('1.250.000', txt).replace('value: 1250000', 'value: ' + num_val).replace('img/og-casa.jpg', 'img/' + og)
     s = re.sub(r'(["\'`(])img/', r'\1/img/', s)
     os.makedirs(os.path.join(ROOT, slug), exist_ok=True)
     open(os.path.join(ROOT, slug, 'index.html'), 'w', encoding='utf-8').write(s)
