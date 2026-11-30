@@ -124,6 +124,7 @@ def head(lang, title, desc, url, img, kw, extra_ld, alt=None):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="QgHza8jxT-zI6jBRjil1dtRoH8wgLv7X0WbBscFyIZI" />
 <title>{html.escape(title)}</title>
 <meta name="description" content="{html.escape(desc)}">
 <meta name="keywords" content="{html.escape(kw)}">
