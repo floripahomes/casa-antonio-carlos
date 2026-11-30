@@ -40,7 +40,8 @@ for slug, num, fone, nome in PAGINAS:
     s = s.replace(FONE_ORIG, fone)
     assert NUM_ORIG not in s
     s = s.replace(f'<meta property="og:url" content="{BASE}/">', f'<meta property="og:url" content="{url}">')
-    s = s.replace(f'<link rel="canonical" href="{BASE}/">', f'<link rel="canonical" href="{url}">')
+    # páginas pessoais: não indexar (conteúdo duplicado); o Google indexa só a principal
+    s = s.replace(f'<link rel="canonical" href="{BASE}/">', f'<meta name="robots" content="noindex, follow">\n<link rel="canonical" href="{BASE}/">')
     assert url in s
     if slug in PRECO:
         txt, num_val, og = PRECO[slug]
