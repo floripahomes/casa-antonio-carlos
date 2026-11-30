@@ -4,12 +4,12 @@ POSTS = [
 dict(
 slug='como-financiar-casa-de-1-milhao-2026',
 title='Como financiar uma casa de R$ 1,25 milhão em 2026: entrada, parcela e renda necessária',
-desc='Simulação de financiamento de casa de R$ 1,25 milhão em 2026: novo teto do SFH de R$ 2,25 milhões, entrada de 20%, prazo de 35 anos, uso do FGTS e renda necessária.',
+desc='Simulação de financiamento de casa de R$ 1,25 milhão em 2026: teto do SFH de R$ 2,25 milhões, entrada de 20%, prazo de 35 anos, uso do FGTS e renda necessária.',
 kw='financiar casa 1 milhão, financiamento casa alto padrão 2026, teto SFH 2,25 milhões, simulação financiamento 1 milhão',
 img='suite.jpg', cat='Financiamento',
-answer='Em 2026 o teto do SFH passou para R$ 2,25 milhões e a Caixa financia até 80% no sistema SAC, em até 35 anos. Numa casa de R$ 1,25 milhão, isso significa entrada a partir de R$ 250 mil (pode incluir FGTS) e cerca de R$ 1 milhão financiado; com juros em torno de 11% ao ano + TR, a primeira parcela fica perto de R$ 11 mil a R$ 12 mil, e a renda familiar exigida costuma ficar acima de R$ 35 mil.',
+answer='Desde outubro de 2025 o teto do SFH é de R$ 2,25 milhões e a Caixa financia até 80% do valor, em até 35 anos. Numa casa de R$ 1,25 milhão, isso significa entrada a partir de R$ 250 mil (pode incluir FGTS) e cerca de R$ 1 milhão financiado; com os juros da Caixa para o SFH (10,99% a 11,49% ao ano + TR na tabela divulgada em março de 2026; o banco disse em novembro que estuda reajuste), a primeira parcela fica perto de R$ 11 mil a R$ 12 mil, e a renda familiar exigida costuma ficar acima de R$ 35 mil.',
 body='''
-<p>Muita gente acha que casa acima de R$ 1 milhão só se compra à vista. Em 2026, isso mudou: o <strong>teto do SFH subiu de R$ 1,5 milhão para R$ 2,25 milhões</strong> e a Caixa voltou a financiar até 80% do valor do imóvel no sistema SAC (até 70% na tabela Price), com prazo de até 420 meses.</p>
+<p>Muita gente acha que casa acima de R$ 1 milhão só se compra à vista. Isso mudou: em outubro de 2025 o governo anunciou que o <strong>teto do SFH subiria de R$ 1,5 milhão para R$ 2,25 milhões</strong>, a Caixa voltou a financiar até 80% do valor do imóvel (antes eram 70%) e, em novembro de 2025, o Conselho Curador do FGTS liberou o uso do fundo para imóveis de até R$ 2,25 milhões, segundo a Agência Brasil. O prazo vai até 420 meses.</p>
 
 <h2>Simulação: casa de R$ 1.250.000</h2>
 <table>
@@ -18,12 +18,12 @@ body='''
 <tr><td>Entrada (20%)</td><td>R$ 250.000 — pode incluir FGTS, carro ou permuta negociados com o vendedor</td></tr>
 <tr><td>Valor financiado</td><td>R$ 1.000.000</td></tr>
 <tr><td>Prazo</td><td>420 meses (35 anos), SAC</td></tr>
-<tr><td>Juros</td><td>cerca de 11% a 12% ao ano + TR, conforme banco e perfil</td></tr>
-<tr><td>1ª parcela (aprox.)</td><td>R$ 11 mil a R$ 12 mil, mais seguros e taxa de administração</td></tr>
+<tr><td>Juros</td><td>Caixa (SFH): 10,99% a 11,49% ao ano + TR, conforme tabela de março de 2026; Bradesco, Itaú e Santander subiram as mínimas para 15%, 12,95% e 12,49% + TR no fim de outubro de 2026 (Times Brasil/Exame)</td></tr>
+<tr><td>1ª parcela (aprox.)</td><td>R$ 11 mil a R$ 12 mil com as taxas da Caixa (mais perto de R$ 14 mil a 15% ao ano), mais seguros e taxa de administração</td></tr>
 <tr><td>Última parcela (aprox.)</td><td>cerca de R$ 2,4 mil</td></tr>
 <tr><td>Renda familiar aproximada</td><td>acima de R$ 35 mil (parcela até ~30% da renda)</td></tr>
 </table>
-<p><em>Simulação ilustrativa. Taxas, seguros e aprovação dependem do banco e da análise de crédito. Faça a simulação oficial no banco de sua preferência.</em></p>
+<p><em>Simulação ilustrativa, revisada em 30/11/2026. <a href="/blog/caixa-vai-aumentar-juros-financiamento-imobiliario/">Veja o que se sabe sobre o possível reajuste da Caixa</a>. Taxas, seguros e aprovação dependem do banco e da análise de crédito. Faça a simulação oficial no banco de sua preferência.</em></p>
 
 <h2>Como diminuir a parcela</h2>
 <ul>
@@ -41,8 +41,8 @@ body='''
 <p>Quer ajuda para montar o melhor plano de pagamento? <a href="{WA}">Chame a A2N no WhatsApp</a>.</p>
 ''',
 faq=[
-('Qual o valor máximo de imóvel para financiar pelo SFH em 2026?','R$ 2,25 milhões. Até 2025 o teto era de R$ 1,5 milhão.'),
-('Quanto preciso de entrada para uma casa de R$ 1,25 milhão?','Pelas regras da Caixa no SAC, a partir de 20%, ou seja, cerca de R$ 250 mil, além dos custos de ITBI e registro.'),
+('Qual o valor máximo de imóvel para financiar pelo SFH em 2026?','R$ 2,25 milhões, valor anunciado pelo governo em outubro de 2025. Antes, o teto era de R$ 1,5 milhão.'),
+('Quanto preciso de entrada para uma casa de R$ 1,25 milhão?','Com a cota de até 80% da Caixa, a partir de 20%, ou seja, cerca de R$ 250 mil, além dos custos de ITBI e registro.'),
 ('Posso usar FGTS em casa acima de R$ 1 milhão?','Sim, se o imóvel estiver dentro do teto do SFH (R$ 2,25 milhões) e você cumprir as regras do FGTS.'),
 ]),
 

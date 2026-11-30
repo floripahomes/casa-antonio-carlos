@@ -44,7 +44,7 @@ faq=[
 ('Quanto custa uma casa em Antônio Carlos – SC?','Depende muito da localização e do padrão. Casas novas de alto padrão no Centro são raras; um exemplo em 2026 é a casa da A2N, com lote de 360 m², 165 m² construídos e piscina, por R$ 1.250.000.'),
 ('Antônio Carlos fica longe de Florianópolis?','Não. A cidade fica a cerca de 30 km da capital, na Grande Florianópolis, com acesso pela BR-101 através de Biguaçu.'),
 ('Antônio Carlos é uma boa cidade para morar?','Para quem busca tranquilidade, natureza, segurança e casa com terreno perto da capital, sim. É uma cidade pequena (cerca de 12,5 mil habitantes), de colonização alemã e economia forte na agricultura familiar.'),
-('Dá para financiar casa em Antônio Carlos?','Sim. Imóveis residenciais de até R$ 2,25 milhões podem ser financiados pelo SFH, e a Caixa financia até 80% do valor no sistema SAC, conforme análise de crédito.'),
+('Dá para financiar casa em Antônio Carlos?','Sim. Imóveis residenciais de até R$ 2,25 milhões podem ser financiados pelo SFH, e a Caixa financia até 80% do valor, conforme análise de crédito.'),
 ]),
 
 dict(
@@ -183,7 +183,7 @@ title='Casa de alto padrão na Grande Florianópolis acima de R$ 1 milhão: onde
 desc='Onde comprar casa de alto padrão acima de R$ 1 milhão na Grande Florianópolis em 2026: cidades, o que esperar pelo valor, financiamento até R$ 2,25 milhões e opções prontas.',
 kw='casa alto padrão Grande Florianópolis, casa de luxo perto de Florianópolis, casa acima de 1 milhão SC, casa alto padrão Santa Catarina',
 img='sala.jpg', cat='Alto padrão',
-answer='Com cerca de R$ 1 milhão a R$ 1,5 milhão, dentro de Florianópolis normalmente se compra um apartamento; nas cidades vizinhas, como Antônio Carlos, o mesmo valor compra uma casa nova térrea com terreno de 360 m², piscina e suíte. Desde 2026, imóveis de até R$ 2,25 milhões podem ser financiados pelo SFH, com uso do FGTS.',
+answer='Com cerca de R$ 1 milhão a R$ 1,5 milhão, dentro de Florianópolis normalmente se compra um apartamento; nas cidades vizinhas, como Antônio Carlos, o mesmo valor compra uma casa nova térrea com terreno de 360 m², piscina e suíte. Desde o fim de 2025, imóveis de até R$ 2,25 milhões podem ser financiados pelo SFH, com uso do FGTS.',
 body='''
 <p>Comprar <strong>casa de alto padrão na Grande Florianópolis</strong> é muito diferente de comprar na capital. Dentro da ilha, a faixa de R$ 1 milhão a R$ 1,5 milhão costuma comprar apartamento — o metro quadrado médio anunciado em Florianópolis chegou a R$ 13.690 em outubro de 2026 (FipeZAP). Nas cidades vizinhas, esse mesmo orçamento compra casa com terreno, piscina e privacidade.</p>
 
@@ -200,7 +200,7 @@ body='''
 <p><strong>São José e Palhoça</strong> concentram condomínios fechados, com terrenos menores e taxas mensais. <strong>Antônio Carlos e São Pedro de Alcântara</strong> oferecem casas de rua em lotes maiores, sem taxa de condomínio, num ambiente de cidade pequena. <strong>Governador Celso Ramos</strong> atende quem quer casa de praia.</p>
 
 <h2>Financiamento para imóvel acima de R$ 1 milhão</h2>
-<p>Em 2026 o teto do Sistema Financeiro da Habitação (SFH) subiu de R$ 1,5 milhão para R$ 2,25 milhões, e a Caixa voltou a financiar até 80% do valor no sistema SAC. Isso trouxe casas de alto padrão para as taxas reguladas do SFH e permitiu usar o FGTS na entrada. <a href="/blog/como-financiar-casa-de-1-milhao-2026/">Veja a simulação de uma casa de R$ 1,25 milhão</a>.</p>
+<p>Em outubro de 2025 o governo elevou o teto do Sistema Financeiro da Habitação (SFH) de R$ 1,5 milhão para R$ 2,25 milhões, a Caixa voltou a financiar até 80% do valor e, em novembro de 2025, o Conselho Curador do FGTS liberou o fundo para imóveis até esse valor (Agência Brasil). Isso trouxe casas de alto padrão para as taxas reguladas do SFH e permitiu usar o FGTS na entrada. <a href="/blog/como-financiar-casa-de-1-milhao-2026/">Veja a simulação de uma casa de R$ 1,25 milhão</a>.</p>
 
 <h2>Uma casa que cabe nessa descrição</h2>
 {CASA}

@@ -6,13 +6,14 @@ sys.path.insert(0, os.path.dirname(__file__))
 from blog_posts_1 import POSTS as P1
 from blog_posts_2 import POSTS as P2
 from blog_posts_3 import POSTS as P3
+from blog_posts_2026_11 import POSTS as P2026_11
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://a2nconstrutora.netlify.app'
 DATA = '2026-11-30'
 FONE = '5548996615473'
 IG = 'https://instagram.com/a2nconstrutora'
-POSTS = P1 + P2 + P3
+POSTS = P2026_11 + P1 + P2 + P3  # mais novas primeiro
 for p in POSTS: p.setdefault('lang', 'pt')
 
 T = {
