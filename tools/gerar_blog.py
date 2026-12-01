@@ -7,30 +7,31 @@ from blog_posts_1 import POSTS as P1
 from blog_posts_2 import POSTS as P2
 from blog_posts_3 import POSTS as P3
 from blog_posts_2026_11 import POSTS as P2026_11
+from blog_posts_2026_12 import POSTS as P2026_12
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://a2nconstrutora.netlify.app'
-DATA = '2026-11-30'
+DATA = '2026-12-01'
 FONE = '5548996615473'
 IG = 'https://instagram.com/a2nconstrutora'
-POSTS = P2026_11 + P1 + P2 + P3  # mais novas primeiro
+POSTS = P2026_12 + P2026_11 + P1 + P2 + P3  # mais novas primeiro
 for p in POSTS: p.setdefault('lang', 'pt')
 
 T = {
  'pt': dict(html='pt-BR', og='pt_BR', blog='Blog', home='Início', casa='A casa', read='Ler matéria', faq='Perguntas frequentes',
-            rel='Leia também', upd='Atualizado em 30 de novembro de 2026', by='Por A2N Construtora e Incorporadora',
+            rel='Leia também', upd='Atualizado em 1º de dezembro de 2026', by='Por A2N Construtora e Incorporadora',
             wa='Falar no WhatsApp', wamsg='Olá! Li o blog da A2N e quero informações sobre a casa em Antônio Carlos: ',
             cta_t='Casa à venda no Centro de Antônio Carlos – SC', see='Ver fotos, 3D e planta',
             specs=['Lote de 360 m²', '165 m² construídos', '3 dormitórios (1 suíte)', 'Piscina e deck', '2 vagas cobertas', 'Entrega fev/2027'],
             pay='Aceita financiamento, carro e permuta', price='R$ 1.250.000', short='Resposta rápida'),
  'en': dict(html='en', og='en_US', blog='Blog', home='Home', casa='The house', read='Read article', faq='Frequently asked questions',
-            rel='Related articles', upd='Updated November 30, 2026', by='By A2N Construtora e Incorporadora',
+            rel='Related articles', upd='Updated December 1, 2026', by='By A2N Construtora e Incorporadora',
             wa='Message us on WhatsApp', wamsg="Hi! I read A2N's blog and I'd like information about the house in Antônio Carlos: ",
             cta_t='House for sale in Antônio Carlos, near Florianópolis', see='See photos, 3D model and floor plan',
             specs=['360 m² lot', '165 m² built', '3 bedrooms (1 en-suite)', 'Pool and deck', '2 covered parking spaces', 'Ready Feb 2027'],
             pay='Financing, car or property trade accepted', price='R$ 1,250,000', short='Quick answer'),
  'es': dict(html='es', og='es_AR', blog='Blog', home='Inicio', casa='La casa', read='Leer nota', faq='Preguntas frecuentes',
-            rel='Seguí leyendo', upd='Actualizado el 30 de noviembre de 2026', by='Por A2N Construtora e Incorporadora',
+            rel='Seguí leyendo', upd='Actualizado el 1 de diciembre de 2026', by='Por A2N Construtora e Incorporadora',
             wa='Escribinos por WhatsApp', wamsg='¡Hola! Leí el blog de A2N y quiero información sobre la casa en Antônio Carlos: ',
             cta_t='Casa en venta en Antônio Carlos, cerca de Florianópolis', see='Ver fotos, 3D y plano',
             specs=['Lote de 360 m²', '165 m² construidos', '3 dormitorios (1 en suite)', 'Piscina y deck', '2 cocheras cubiertas', 'Entrega feb/2027'],
