@@ -3,6 +3,65 @@
 
 POSTS = [
 dict(
+slug='amortizacao-financiamento-imobiliario-prazo-ou-parcela',
+title='Amortização do financiamento imobiliário: reduzir prazo ou parcela? Regras, FGTS e o projeto que proíbe valor mínimo',
+desc='Como funciona a amortização do financiamento imobiliário, quanto se economiza reduzindo o prazo ou a parcela (com simulação), como usar o FGTS e o que propõe o PL 6055/2026, que quer proibir valor mínimo para amortizar.',
+kw='amortização financiamento imobiliário, amortizar financiamento imobiliário, reduzir prazo ou parcela, amortização extraordinária, amortizar com FGTS, PL 6055/2026 valor mínimo amortização',
+img='sala.jpg', cat='Financiamento',
+answer='Amortizar é pagar uma parte do saldo devedor do financiamento antes do prazo; pelo Código de Defesa do Consumidor (art. 52, §2º), os juros caem na proporção do valor antecipado. Na hora de amortizar, o banco pergunta se você quer reduzir o prazo ou a parcela: reduzir o prazo costuma economizar mais juros, e reduzir a parcela alivia o orçamento do mês. Numa simulação ilustrativa de R$ 1 milhão em 35 anos pelo SAC a 11,49% ao ano, um aporte de R$ 50 mil no 12º mês economiza cerca de R$ 181 mil em juros se reduzir o prazo, contra cerca de R$ 93 mil se reduzir a parcela. O FGTS pode ser usado para amortizar a cada 2 anos. Em 2/12/2026 foi apresentado na Câmara o PL 6055/2026, que propõe proibir valor mínimo para amortizar; ele ainda não é lei.',
+body='''
+<p>Nesta quarta-feira, 2 de dezembro de 2026, um projeto de lei apresentado na Câmara dos Deputados trouxe de volta uma dúvida que muita gente tem antes e depois de assinar o contrato da casa: <strong>como funciona a amortização do financiamento imobiliário</strong> — e vale mais a pena reduzir o prazo ou a parcela? Com a Selic em 13,75% ao ano desde a decisão do Copom de 4 de novembro, segundo a Agência Brasil, e os bancos cobrando juros altos no crédito imobiliário, saber amortizar bem pode significar centenas de milhares de reais a menos pagos em juros. Abaixo, o que diz a lei, o que propõe o projeto novo e uma simulação para você entender a diferença.</p>
+
+<h2>O que é amortizar o financiamento</h2>
+<p>Cada parcela do financiamento tem duas partes: os <strong>juros</strong> do mês e a <strong>amortização</strong>, que é o pedaço que abate a dívida de verdade. Amortizar por fora — a chamada amortização extraordinária — é pagar um valor extra que vai direto para o saldo devedor. Como os juros são calculados sobre esse saldo, cada real antecipado deixa de render juros pelo resto do contrato.</p>
+<p>Esse direito está na lei: o artigo 52, §2º, do Código de Defesa do Consumidor (Lei 8.078/1990) garante ao consumidor a liquidação antecipada do débito, <strong>total ou parcial</strong>, com redução proporcional dos juros e demais acréscimos.</p>
+
+<h2>O projeto que quer proibir valor mínimo para amortizar</h2>
+<p>Segundo o portal Atlas Público, que acompanha as proposições da Câmara, o deputado Aureo Ribeiro (Solidariedade-RJ) apresentou em 2 de dezembro de 2026 o <strong>PL 6055/2026</strong>. O texto proíbe bancos e demais instituições autorizadas pelo Banco Central de impor "valor mínimo ou barreiras operacionais" para amortizações parciais, inclusive em financiamentos imobiliários. Pela proposta:</p>
+<ul>
+<li>em contratos do SFH e do SFI, o devedor poderia amortizar parcialmente o saldo <strong>a qualquer tempo e em qualquer valor</strong>;</li>
+<li>canais digitais e presenciais teriam que aceitar aportes de qualquer quantia, com redução proporcional dos juros;</li>
+<li>o projeto acrescenta um parágrafo ao art. 52 do CDC e um artigo 5º-A à Lei 9.514/1997.</li>
+</ul>
+<p>Na justificativa, o autor afirma que algumas instituições só aceitam amortização a partir do valor de uma prestação mensal, o que impede o uso de pequenas quantias. Guias como o da Remessa Online também relatam que a Caixa normalmente pede um valor igual ou maior que a parcela. <strong>Importante:</strong> o projeto acabou de ser apresentado e ainda precisa passar pelas comissões e pelas votações no Congresso. Hoje, valem as regras do seu contrato e do seu banco.</p>
+
+<h2>Reduzir o prazo ou a parcela? Uma simulação</h2>
+<p>Para mostrar a diferença, fizemos uma conta ilustrativa: financiamento de <strong>R$ 1 milhão em 420 meses (35 anos) pelo SAC</strong>, com juros de 11,49% ao ano (topo da faixa da tabela de aquisição da Caixa divulgada em março de 2026 pela IstoÉ Dinheiro), sem TR e sem seguros. No 12º mês, a família faz um aporte de <strong>R$ 50 mil</strong>:</p>
+<ul>
+<li><strong>Sem amortizar:</strong> cerca de R$ 1,92 milhão em juros ao longo do contrato; a 13ª parcela fica em torno de R$ 11.226.</li>
+<li><strong>Reduzindo o prazo:</strong> o contrato termina 21 meses antes e a economia de juros é de cerca de <strong>R$ 181 mil</strong>. A 13ª parcela cai para cerca de R$ 10.770, porque no SAC os juros do mês também diminuem.</li>
+<li><strong>Reduzindo a parcela:</strong> o prazo continua o mesmo e a economia é de cerca de <strong>R$ 93 mil</strong>. A 13ª parcela cai para cerca de R$ 10.648.</li>
+</ul>
+<p>Ou seja: reduzir o prazo economizou quase o dobro de juros, enquanto reduzir a parcela trouxe um alívio mensal um pouco maior. É o mesmo princípio apontado por guias como o do QuintoAndar: as parcelas finais carregam anos de juros, e eliminá-las é o que mais economiza. Na tabela Price, onde a parcela é fixa, a lógica dos juros é a mesma, mas o efeito na parcela aparece menos. Os números da sua situação dependem da taxa, do sistema e do saldo — peça a simulação ao banco antes de decidir.</p>
+
+<h2>Dá para amortizar com o FGTS?</h2>
+<p>Sim, em contratos que seguem as regras do FGTS. Segundo os guias do QuintoAndar e da Remessa Online e a CNN Brasil, o FGTS pode ser usado para amortizar ou quitar o saldo <strong>a cada 2 anos</strong>, por quem tem pelo menos 3 anos de trabalho sob o regime do FGTS (somando períodos) e não tem outro imóvel residencial na cidade onde mora ou trabalha. Também é possível usar o fundo para pagar parte das prestações — até 80% do valor por até 12 meses seguidos. As regras completas estão no nosso <a href="/blog/como-usar-fgts-para-comprar-casa/">guia de como usar o FGTS para comprar casa</a>.</p>
+
+<h2>Como pedir a amortização na prática</h2>
+<ol>
+<li><strong>Deixe as parcelas em dia.</strong> Os guias consultados informam que, na Caixa, a amortização só é liberada com o contrato sem atraso.</li>
+<li><strong>Simule no app ou na agência.</strong> Na Caixa, o pedido pode ser feito pelo aplicativo Habitação Caixa, pelo internet banking ou numa agência; com FGTS, o início é pelo aplicativo FGTS.</li>
+<li><strong>Escolha prazo ou parcela</strong> olhando para o seu orçamento: se a parcela está apertada, reduzir a parcela traz segurança; se o orçamento está folgado, reduzir o prazo economiza mais.</li>
+<li><strong>Pague o boleto dentro do vencimento</strong> e confira o novo extrato do contrato.</li>
+</ol>
+
+<h2>O que isso muda para quem ainda vai comprar casa</h2>
+<p>A amortização começa antes do contrato: quanto <strong>menos você financia</strong>, menos juros paga desde o primeiro mês. Uma entrada maior, o FGTS na compra e, quando o vendedor aceita, um carro ou outro imóvel na negociação reduzem o saldo inicial. Depois, aportes extras — 13º salário, bônus, a venda de um bem — podem ir para a amortização. <a href="/blog/como-financiar-casa-de-1-milhao-2026/">Nesta simulação de uma casa de R$ 1,25 milhão</a> você vê entrada, parcela e renda estimadas. Lembrando que a aprovação do crédito depende sempre da análise do banco, e que nenhuma estratégia de amortização substitui conferir o contrato.</p>
+
+<h2>Ensinamento prático: planeje a amortização junto com a compra</h2>
+<p>Antes de assinar, pergunte ao banco: qual o valor mínimo para amortizar, se há canal digital, como o FGTS entra e qual a diferença entre reduzir prazo e parcela no seu contrato. Assim você compra já sabendo como vai sair da dívida mais cedo. E, se a ideia é morar em Santa Catarina, perto de tudo e sem pagar preço de ilha, vale conhecer a casa que a A2N está terminando no Centro de Antônio Carlos, a cerca de 30 km de Florianópolis: térrea, nova, com 3 dormitórios, piscina e lote de 360 m², por R$ 1,25 milhão. Ela aceita financiamento, carro e permuta, e a entrega está prevista para fevereiro de 2027:</p>
+{CASA}
+<p>Quer montar a conta de entrada, financiamento e permuta para essa casa? <a href="{WA}">Chame a A2N no WhatsApp (48) 99661-5473</a> ou acompanhe a obra no <a href="{IG}">Instagram @a2nconstrutora</a>.</p>
+<p><em>Fontes: Atlas Público (PL 6055/2026, apresentado em 02/12/2026 na Câmara dos Deputados); Código de Defesa do Consumidor, Lei 8.078/1990, art. 52, §2º; Agência Brasil (Copom, 04/11/2026); IstoÉ Dinheiro (tabela de juros da Caixa, março/2026); QuintoAndar (abril/2026), Remessa Online (janeiro/2026) e CNN Brasil (maio/2026) sobre amortização e FGTS. Simulação própria, ilustrativa, sem TR e seguros. Esta matéria não é recomendação financeira; as condições de cada contrato são confirmadas pelo banco.</em></p>
+''',
+faq=[
+('O que é melhor na amortização: reduzir prazo ou parcela?','Reduzir o prazo costuma economizar mais juros, porque elimina as últimas parcelas do contrato. Reduzir a parcela economiza menos, mas alivia o orçamento mensal. Numa simulação ilustrativa de R$ 1 milhão em 35 anos pelo SAC a 11,49% ao ano, um aporte de R$ 50 mil economizou cerca de R$ 181 mil reduzindo o prazo e cerca de R$ 93 mil reduzindo a parcela.'),
+('Existe valor mínimo para amortizar o financiamento imobiliário?','Hoje depende do banco e do contrato; guias relatam que a Caixa normalmente pede um valor igual ou maior que uma parcela. O PL 6055/2026, apresentado na Câmara em 2 de dezembro de 2026, propõe proibir esse valor mínimo, mas ainda não é lei.'),
+('Posso usar o FGTS para amortizar o financiamento?','Sim, em contratos dentro das regras do FGTS, a cada 2 anos, para quem tem pelo menos 3 anos de trabalho sob o regime do FGTS e não tem outro imóvel residencial na cidade onde mora ou trabalha.'),
+('O banco pode cobrar multa por amortizar?','O Código de Defesa do Consumidor (art. 52, §2º) garante a liquidação antecipada, total ou parcial, com redução proporcional dos juros. Confira no seu contrato e com o banco as condições de cada pedido.'),
+],
+),
+dict(
 slug='como-usar-fgts-para-comprar-casa',
 title='Como usar o FGTS para comprar casa em 2026: regras, limite de R$ 2,25 milhões e passo a passo',
 desc='Quem pode usar o FGTS para comprar casa, qual o valor máximo do imóvel, se dá para usar na entrada, em casa em construção e em outra cidade da Grande Florianópolis. Guia atualizado em dezembro de 2026.',
