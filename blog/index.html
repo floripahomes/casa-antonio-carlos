@@ -124,10 +124,10 @@ if (window.PIXEL_ID) {
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href*="wa.me"]');
   if (!a) return;
-  /* UM evento só (Lead) por pessoa a cada 24 h, mesmo clicando várias vezes ou voltando ao site.
-     A página de origem vai em content_category (principal, rickson, blog...). */
+  /* UM evento só por pessoa a cada 24 h, mesmo clicando várias vezes ou voltando ao site:
+     Lead_principal, Lead_rickson, Lead_blog... (é o evento que as campanhas de Vendas aceitam). */
   if (umaVez('lead24_' + PAGINA, 1440)) {
-    evento('Lead', {content_name: 'Casa Centro Antônio Carlos', content_category: PAGINA, value: 1250000, currency: 'BRL'});
+    evento('Lead_' + PAGINA, {pagina: PAGINA, content_name: 'Casa Centro Antônio Carlos', value: 1250000, currency: 'BRL'});
   }
   /* dá tempo de enviar o evento antes de abrir o WhatsApp */
   e.preventDefault(); const href = a.href; setTimeout(() => { location.href = href; }, 350);
