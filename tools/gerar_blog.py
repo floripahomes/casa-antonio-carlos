@@ -11,7 +11,7 @@ from blog_posts_2026_12 import POSTS as P2026_12
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = 'https://a2nconstrutora.netlify.app'
-DATA = '2026-12-02'
+DATA = '2026-12-03'
 FONE = '5548996615473'
 IG = 'https://instagram.com/a2nconstrutora'
 POSTS = P2026_12 + P2026_11 + P1 + P2 + P3  # mais novas primeiro

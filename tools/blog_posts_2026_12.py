@@ -3,6 +3,55 @@
 
 POSTS = [
 dict(
+slug='reforma-tributaria-imoveis-2027-o-que-muda-para-quem-compra',
+title='Reforma tributária nos imóveis: o que muda em 2027 para quem vai comprar casa',
+desc='O que a reforma tributária muda na compra de imóvel a partir de 2027: CBS no lugar de PIS/Cofins, redução de 50%, redutor social de R$ 100 mil, regra para quem vende a casa onde mora e o que continua igual (ITBI e IR).',
+kw='reforma tributária imóveis, reforma tributária imóveis 2027, CBS imóveis, IBS imóveis, redutor social imóvel, imposto compra de imóvel 2027, reforma tributária comprar casa',
+img='planta.jpg', cat='Dicas de compra',
+answer='A partir de janeiro de 2027 começa a ser cobrada a CBS, que substitui PIS e Cofins; o IBS entra aos poucos de 2029 a 2032 e o sistema fica completo em 2033, pela Lei Complementar 214/2025. Para imóveis, a lei prevê redução de 50% na alíquota, um redutor social de R$ 100 mil na base de cálculo da venda de imóvel residencial novo e um redutor de ajuste que tributa só a diferença sobre o custo. Quem paga é a construtora ou incorporadora (e o custo pode estar no preço); a pessoa física que vende de forma eventual, como a casa onde mora, não paga CBS/IBS e continua só com o IR sobre ganho de capital. O ITBI continua municipal e não muda.',
+body='''
+<p>A busca por <strong>reforma tributária imóveis</strong> disparou em novembro: passou de cerca de 140 buscas mensais no Brasil, em setembro e outubro, para 720 em novembro de 2026, segundo o Ubersuggest. Faz sentido. Em menos de um mês, no dia 1º de janeiro de 2027, começa a cobrança da CBS, o novo tributo federal criado pela Emenda Constitucional 132/2023 e regulamentado pela Lei Complementar 214/2025. Quem está prestes a comprar casa quer saber: o imóvel vai ficar mais caro? Tenho que pagar algum imposto novo? Abaixo, o que já está definido em lei, o que ainda é estimativa e o que muda — e o que não muda — na prática.</p>
+
+<h2>O calendário: de 2026 a 2033</h2>
+<ul>
+<li><strong>2026 – ano-teste.</strong> Não há cobrança efetiva de IBS e CBS, mas as empresas já destacam alíquotas simbólicas (0,9% de CBS e 0,1% de IBS) nas notas, compensáveis, segundo o portal Portas e o guia da Porta8.</li>
+<li><strong>2027 – começa a CBS.</strong> A Contribuição sobre Bens e Serviços substitui o PIS e a Cofins (Portas, Tactus e Porta8).</li>
+<li><strong>2029 a 2032 – entra o IBS.</strong> O Imposto sobre Bens e Serviços, de estados e municípios, sobe aos poucos enquanto ICMS e ISS caem. Segundo o Portas, é a partir daí que a venda de imóveis por empresas passa a ter um tributo que antes não existia nessa operação, já que ICMS e ISS não incidiam sobre ela.</li>
+<li><strong>2033 – sistema completo</strong>, com o fim de ICMS e ISS.</li>
+</ul>
+
+<h2>As regras especiais para imóveis</h2>
+<p>A LC 214/2025 criou um regime específico para operações com imóveis. Os pontos principais, conforme o Radar da Reforma Tributária, que cita os artigos da lei:</p>
+<ul>
+<li><strong>Redução de 50% na alíquota</strong> para venda, construção e corretagem de imóveis (art. 261). Na locação residencial, a redução é de 70%.</li>
+<li><strong>Redutor social de R$ 100 mil</strong> (art. 259): na venda de imóvel residencial novo, esse valor é descontado da base de cálculo, uma única vez por imóvel. Para lote residencial, o redutor é de R$ 30 mil.</li>
+<li><strong>Redutor de ajuste</strong> (arts. 257 e 258): o custo de aquisição do imóvel, corrigido pelo IPCA, também sai da base, de modo que o tributo recai sobre a diferença e não sobre o preço cheio. Para imóveis que já existem, o valor inicial é calculado com base na situação em 31 de dezembro de 2026.</li>
+</ul>
+<p>Quanto isso vai pesar? Aqui ainda não há número oficial, e as estimativas divergem bastante. Um tributarista ouvido pelo Portas estima uma CBS efetiva em torno de 4,5% na venda de imóvel por empresa em 2027; para 2033, as projeções citadas pelo mesmo portal, incluindo a da Abrainc, falam em carga de 13% a 14%, dependendo da alíquota de referência que for fixada. Já o Radar calcula que a carga sobre apartamentos novos pode ficar abaixo de 3% do preço, por causa dos redutores. A diferença mostra que a conta depende muito de custo, terreno e redutores de cada obra.</p>
+
+<h2>O que muda na prática para quem compra casa</h2>
+<p><strong>Comprando imóvel novo de construtora ou incorporadora:</strong> quem recolhe a CBS (e, depois, o IBS) é a empresa vendedora, não o comprador. O que pode acontecer é o custo ser repassado ao preço, como lembra o Radar. Por isso, a pergunta útil é se o preço do contrato é fechado e se há alguma cláusula de reajuste ligada a tributos.</p>
+<p><strong>Comprando de pessoa física (imóvel usado):</strong> não há CBS nem IBS automaticamente, segundo a Porta8. A pessoa física só vira contribuinte se vender de forma habitual: mais de 3 imóveis distintos no ano anterior, adquiridos há menos de 5 anos, ou se tiver construído e vendido mais de 1 imóvel nos últimos 5 anos (Portas e Radar).</p>
+<p><strong>Vendendo a sua casa para comprar outra:</strong> quem vende a casa onde mora, de forma eventual, não é contribuinte de CBS/IBS. Continua valendo o Imposto de Renda sobre ganho de capital, de 15% a 22,5%, com as isenções que já existem.</p>
+<p><strong>O que não muda:</strong> o ITBI continua sendo municipal, com alíquota definida por cada prefeitura, e escritura e registro seguem com as mesmas regras, segundo a Porta8. Se você quer entender esses custos, veja <a href="/blog/custos-para-comprar-casa-itbi-escritura-registro/">quanto custa comprar uma casa além do preço: ITBI, escritura e registro</a>.</p>
+
+<h2>E os juros?</h2>
+<p>A reforma mexe com impostos, não com a taxa do financiamento. O que pesa na parcela é a Selic, que o Copom manteve em 13,75% ao ano em 4 de novembro de 2026, interrompendo o ciclo de cortes, e a política de cada banco. As próximas decisões do Copom seguem sendo a principal referência para quem acompanha o crédito imobiliário. Nenhuma regra da reforma garante aprovação de crédito ou valorização do imóvel.</p>
+
+<h2>Ensinamento prático: compare preço fechado com preço futuro</h2>
+<p>Quem compra casa nova em 2026 ou no começo de 2027 deve olhar três coisas: se o preço do contrato é fixo, como ele é corrigido até a entrega e quem responde por tributos novos. Com isso claro, a reforma deixa de ser uma incógnita e vira só mais um item da conta. Vale também lembrar que comprar na fase final da obra costuma permitir negociar condições antes da entrega — explicamos isso em <a href="/blog/comprar-casa-em-construcao-ou-pronta/">comprar casa em construção ou pronta</a>.</p>
+<p>Se você procura uma casa nova em Santa Catarina, perto de tudo, a A2N está terminando uma casa térrea no Centro de Antônio Carlos, a cerca de 30 km de Florianópolis: lote de 360 m², 165 m² construídos, 3 dormitórios (1 suíte), piscina com deck e 2 vagas cobertas, por R$ 1,25 milhão. A entrega está prevista para fevereiro de 2027, e a casa aceita financiamento, carro e permuta:</p>
+{CASA}
+<p>Quer saber como fica a negociação dessa casa? <a href="{WA}">Fale com a A2N no WhatsApp (48) 99661-5473</a> ou acompanhe a obra no <a href="{IG}">Instagram @a2nconstrutora</a>.</p>
+<p><em>Fontes: Emenda Constitucional 132/2023 e Lei Complementar 214/2025; Radar da Reforma Tributária (abril/2026, com os artigos da LC 214); Portas (atualizado em abril/2026); Tactus (novembro/2025); Porta8 (setembro/2026); Money Report (Copom, 04/11/2026); Ubersuggest (volume de busca, Brasil, consultado em 03/12/2026). As estimativas de carga tributária são de especialistas e entidades, não números oficiais. Esta matéria não é orientação tributária; para o seu caso, consulte um contador ou advogado.</em></p>
+''',
+faq=[
+('A reforma tributária vai deixar o imóvel mais caro em 2027?','Ainda não há número oficial. A CBS começa em 2027 e incide sobre a venda feita por empresas, com redução de 50% e redutores na base de cálculo. Estimativas citadas pelo portal Portas falam em CBS efetiva de cerca de 4,5% em 2027, mas o efeito no preço depende de cada obra e de cada vendedor.'),
+('Pessoa física paga CBS ou IBS ao vender a casa onde mora?','Não. A venda eventual por pessoa física não tem CBS/IBS; continua valendo só o Imposto de Renda sobre ganho de capital. A pessoa física só vira contribuinte se vender mais de 3 imóveis no ano anterior adquiridos há menos de 5 anos, ou se construir e vender mais de 1 imóvel em 5 anos.'),
+('O que é o redutor social de R$ 100 mil?','É um valor que a Lei Complementar 214/2025 (art. 259) manda descontar da base de cálculo do IBS e da CBS na venda de imóvel residencial novo, uma vez por imóvel. Para lote residencial, o redutor é de R$ 30 mil.'),
+('O ITBI acaba com a reforma tributária?','Não. O ITBI continua municipal, com alíquota definida por cada prefeitura, e não é substituído por IBS ou CBS.'),
+]),
+dict(
 slug='amortizacao-financiamento-imobiliario-prazo-ou-parcela',
 title='Amortização do financiamento imobiliário: reduzir prazo ou parcela? Regras, FGTS e o projeto que proíbe valor mínimo',
 desc='Como funciona a amortização do financiamento imobiliário, quanto se economiza reduzindo o prazo ou a parcela (com simulação), como usar o FGTS e o que propõe o PL 6055/2026, que quer proibir valor mínimo para amortizar.',
