@@ -248,12 +248,17 @@ if (window.PIXEL_ID) {
   /* espera 1,5 s para o cookie _fbp existir antes de mandar pelo servidor */
   evento('PageView', {pagina: PAGINA}, 1500);
 }
+window.__t0 = Date.now(); window.__rolou = 0;
+addEventListener('scroll', () => { const h = document.documentElement.scrollHeight - innerHeight; if (h > 0) window.__rolou = Math.max(window.__rolou, scrollY / h); }, {passive: true});
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href*="wa.me"]');
   if (!a) return;
   /* UM evento só por pessoa a cada 24 h, mesmo clicando várias vezes ou voltando ao site:
      Lead_principal, Lead_rickson, Lead_blog... (é o evento que as campanhas de Vendas aceitam). */
-  if (umaVez('lead24_' + PAGINA, 1440)) {
+  /* Só conta quem demonstrou interesse: 15 s ou mais no site E rolou pelo menos 25% da página.
+     Toque acidental logo ao abrir o anúncio não vira Lead (o WhatsApp abre do mesmo jeito). */
+  const tempo = Date.now() - (window.__t0 || 0), rolou = window.__rolou || 0;
+  if (tempo >= 15000 && rolou >= 0.25 && umaVez('lead24_' + PAGINA, 1440)) {
     evento('Lead_' + PAGINA, {pagina: PAGINA, content_name: 'Casa Centro Antônio Carlos', value: 1450000, currency: 'BRL'});
   }
   /* dá tempo de enviar o evento antes de abrir o WhatsApp */

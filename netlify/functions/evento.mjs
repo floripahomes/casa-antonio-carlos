@@ -28,6 +28,7 @@ export default async (req, context) => {
     action_source: 'website',
     user_data, custom_data,
   };
+  console.log('evento', nome, (b.dados && b.dados.pagina) || '', context.ip);
   const r = await fetch(`https://graph.facebook.com/v24.0/${PIXEL}/events?access_token=${encodeURIComponent(token)}`, {
     method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ data: [evento], ...(/^TEST\w{1,20}$/.test(b.test_event_code || '') ? { test_event_code: b.test_event_code } : {}) }),
   });
