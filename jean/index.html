@@ -260,6 +260,8 @@ document.addEventListener('click', e => {
   const tempo = Date.now() - (window.__t0 || 0), rolou = window.__rolou || 0;
   if (tempo >= 15000 && rolou >= 0.25 && umaVez('lead24_' + PAGINA, 1440)) {
     evento('Lead_' + PAGINA, {pagina: PAGINA, content_name: 'Casa Centro Antônio Carlos', value: 1450000, currency: 'BRL'});
+    /* mesmo toque também como Lead padrão, para a coluna "Leads" do Gerenciador mostrar o número certo */
+    evento('Lead', {content_category: PAGINA, content_name: 'Casa Centro Antônio Carlos', value: 1450000, currency: 'BRL'});
   }
   /* dá tempo de enviar o evento antes de abrir o WhatsApp */
   e.preventDefault(); const href = a.href; setTimeout(() => { location.href = href; }, 350);
