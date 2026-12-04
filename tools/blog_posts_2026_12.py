@@ -3,6 +3,65 @@
 
 POSTS = [
 dict(
+slug='brazil-golden-visa-real-estate-florianopolis',
+lang='en',
+title='Brazil Golden Visa through real estate: can buying a house near Florianópolis give you residency? (2026)',
+desc='How Brazil\'s real estate investor residency works in 2026: R$ 1 million minimum in the South (R$ 700,000 in the North/Northeast), own funds from abroad, under-construction homes allowed, 4-year permit and what it means if you want a house near Florianópolis.',
+kw='brazil golden visa, brazil golden visa real estate, brazil investor visa real estate, residency by investment brazil, buy house brazil residency, florianopolis golden visa, RN 36/2018',
+img='drone.jpg', cat='International buyers',
+answer='Yes, Brazil has a residency-by-real-estate route, often called the Brazil Golden Visa. Under CNIg Normative Resolution 36/2018, a foreign individual who invests at least R$ 1,000,000 of their own money brought from abroad in urban property can apply for residence; in the North and Northeast the minimum can be up to 30% lower (about R$ 700,000). Several properties can be added together, homes under construction qualify with the right documents, and only the amount above R$ 1 million can be financed. Under the current rules the first permit lasts 4 years, with at least 14 days in Brazil every 2 years, and can then become indefinite if the investment is kept. Florianópolis and Santa Catarina are in the South, so the R$ 1 million minimum applies.',
+body='''
+<p>Search for <strong>Brazil golden visa</strong> has held steady at around 90 to 110 searches a month worldwide in the second half of 2026, according to Ubersuggest, with an advertising cost above US$ 8 per click — a sign that the people asking are serious. Most of them want to know one thing: if I buy a house in Brazil, can I live here? In our <a href="/blog/buy-house-near-florianopolis-brazil-foreigner/">guide to buying a house near Florianópolis as a foreigner</a> we explained that owning property does not give you a visa automatically. That is true — but there is a specific residency route tied to real estate investment. Here is how it works, based on the text of the rule and on recent legal guides.</p>
+
+<h2>The rule: CNIg Normative Resolution 36/2018</h2>
+<p>Brazil does not use the term "golden visa" officially. The route is a <strong>residence authorization for real estate investors</strong>, created by Normative Resolution 36/2018 of the National Immigration Council (CNIg), under the Migration Law (Law 13,445/2017), and later amended. Article 1 says it applies to an individual (<em>pessoa física</em>) who invests "with own funds of foreign origin" in Brazilian real estate.</p>
+<ul>
+<li><strong>Minimum investment:</strong> R$ 1,000,000 in property located in an <strong>urban area</strong> (art. 2). In the North and Northeast regions the minimum may be up to 30% lower, which law firm guides such as Ribeiro Cavalcante (updated November 2026) put at R$ 700,000.</li>
+<li><strong>Built or under construction:</strong> the resolution accepts both "acquisition of built properties" and "acquisition of properties under construction" (art. 2, a and b).</li>
+<li><strong>One or more properties:</strong> you can buy more than one, as long as the total reaches the minimum (art. 2, §2). Co-owners qualify only if each one invested the minimum.</li>
+<li><strong>Financing:</strong> only the part of the price <strong>above R$ 1,000,000</strong> may be financed (art. 3, §2). The first million must be your own money transferred from abroad.</li>
+</ul>
+
+<h2>What you need to prove</h2>
+<p>According to article 3 of the resolution, the application includes a statement from a bank or institution authorized by the Banco Central do Brasil confirming the <strong>international transfer of capital</strong> for the purchase. Then, depending on the property:</p>
+<ul>
+<li><strong>Finished home:</strong> the property registration (<em>matrícula</em>) showing you as owner, free of liens.</li>
+<li><strong>Home under construction:</strong> a <strong>registered</strong> purchase agreement (<em>promessa de compra e venda</em>), the building permit (<em>alvará de construção</em>) and the registered development record (<em>memorial de incorporação</em>). In this case the bank statement can refer to the down payment.</li>
+</ul>
+<p>Guides also list a passport, apostilled criminal record certificates with sworn translation and the CPF, the Brazilian taxpayer number you need for any property deal. Ribeiro Cavalcante notes that, since 2026, foreign direct investment is reported through the Central Bank's SCE-IED system (Law 14,286/2021 and BCB Resolution 278/2022), replacing the old RDE-IED registration that some older guides still mention.</p>
+
+<h2>How long the residency lasts</h2>
+<p>The original 2018 text gave a 2-year permit. Under the current rules, as described in a July 2025 article by Felsberg Advogados published on Migalhas and in the English translation by Oliveira Lawyers:</p>
+<ul>
+<li>the first residence permit lasts <strong>4 years</strong>;</li>
+<li>you must spend at least <strong>14 days in Brazil, consecutive or not, in each 2-year period</strong>;</li>
+<li>you must <strong>keep the investment</strong> — selling the property without replacing it can cost you the residence;</li>
+<li>after the first period, you can request residence for an <strong>indefinite term</strong>.</li>
+</ul>
+<p>Guides estimate 3 to 8 months for the whole process. Family members can usually follow through family reunification, but the consultancies we read disagree on details, so confirm with an immigration lawyer. For later citizenship, Law 13,445/2017 (art. 65) generally asks for 4 years of residence and Portuguese. Also note: since 10 April 2025, US, Canadian and Australian citizens need a visitor visa to enter Brazil, as Ribeiro Cavalcante reminds.</p>
+
+<h2>What this means if you want a house near Florianópolis</h2>
+<p>Santa Catarina is in Brazil's <strong>South region</strong>, so the R$ 1,000,000 minimum applies — there is no reduction here. In Florianópolis, that budget often buys a modest apartment: according to the FipeZAP index, as compiled by MySide, the city's average asking price reached R$ 13,747 per m² in November 2026, up 8.81% in 12 months. Around 30 km away, in towns like <a href="/blog/en-living-in-antonio-carlos-santa-catarina/">Antônio Carlos</a>, the same money can buy a whole house with land.</p>
+<p>Three practical lessons before you sign anything:</p>
+<ol>
+<li><strong>Plan the money first.</strong> The first R$ 1 million must come from your own funds abroad, through an authorized bank and an exchange contract. Keep every record.</li>
+<li><strong>Check the documents the rule asks for.</strong> For a finished house, the deed must be registered in your name. For a house under construction, ask the seller early for the registered agreement, the building permit and the development record — not every project has all three, and your lawyer must confirm the property fits the rule.</li>
+<li><strong>Don't count on a mortgage.</strong> Only the excess above R$ 1 million can be financed, and Brazilian banks usually require local residency and income. We cannot promise visa approval or credit approval; each case is decided by the authorities and the banks.</li>
+</ol>
+
+<h2>A new house in Santa Catarina, close to everything</h2>
+<p>A2N Construtora is finishing a new single-story house in the center of Antônio Carlos, Greater Florianópolis, about 30 km from the capital and its international airport: 360 m² lot, 165 m² built, 3 bedrooms (1 suite), pool with deck and 2 covered parking spaces. The price is <strong>R$ 1,250,000</strong> — above the R$ 1 million minimum of the residency rule — with delivery scheduled for February 2027. We also accept financing, a car or a property exchange as part of the payment.</p>
+{CASA}
+<p>We answer international buyers in English on <a href="{WA}">WhatsApp +55 48 99661-5473</a>, and we can share the property documents for your lawyer to review. Follow the construction on <a href="{IG}">Instagram @a2nconstrutora</a>.</p>
+<p><em>Sources: CNIg Normative Resolution 36/2018 (original text, Legisweb); Felsberg Advogados on Migalhas (July 2025); Oliveira Lawyers (English translation of RN 36/2018 and its amendment); Ribeiro Cavalcante, "Brazil Investor Visa" guide (updated 28/11/2026); Global Citizen Solutions (updated July 2026); FipeZAP via MySide (November 2026); Law 13,445/2017; Ubersuggest (global search volume, checked 04/12/2026). This article is not legal or immigration advice; rules can change, so consult a Brazilian immigration lawyer for your case.</em></p>
+''',
+faq=[
+('Does Brazil have a golden visa for real estate?','Yes, in practice. CNIg Normative Resolution 36/2018 grants residence to a foreign individual who invests at least R$ 1,000,000 of their own foreign funds in urban property in Brazil (up to 30% less, about R$ 700,000, in the North and Northeast). It is officially called a residence authorization for real estate investment.'),
+('Can I get Brazilian residency by buying a house under construction?','The resolution accepts properties under construction, as long as you present a registered purchase agreement, the building permit and the registered development record (memorial de incorporação), plus the bank statement of the international transfer.'),
+('Can I use a mortgage for the Brazil real estate investor visa?','Only for the amount above R$ 1,000,000. The first R$ 1 million must be your own money transferred from abroad through an authorized institution.'),
+('How long does the Brazil real estate residency last?','Under the current rules the first permit lasts 4 years. You must stay at least 14 days in Brazil in each 2-year period and keep the investment; after that you can request residence for an indefinite term.'),
+]),
+dict(
 slug='reforma-tributaria-imoveis-2027-o-que-muda-para-quem-compra',
 title='Reforma tributária nos imóveis: o que muda em 2027 para quem vai comprar casa',
 desc='O que a reforma tributária muda na compra de imóvel a partir de 2027: CBS no lugar de PIS/Cofins, redução de 50%, redutor social de R$ 100 mil, regra para quem vende a casa onde mora e o que continua igual (ITBI e IR).',
